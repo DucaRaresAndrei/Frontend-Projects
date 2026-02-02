@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Album Photo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="namePopup" class="popup">
+    <div class="popup-content">
+      <h2>Introdu numele tau</h2>
+      <input type="text" id="usernameInput" placeholder="Numele tău" />
+      <button id="submitName">OK</button>
+    </div>
+  </div>
+
+  <header>
+    <nav>
+      <button id="albumsBtn">Albume</button>
+      <button id="photosBtn">Poze</button>
+    </nav>
+  </header>
+
+  <div id="welcomeMessage" class="center-text"></div>
+
+  <main id="mainContent"></main>
+
+  <div id="paginationControls" class="pagination-controls">
+    <button id="prevBtn">◀</button>
+    <button id="nextBtn">▶</button>
+  </div>
+
+  <button id="backBtn" class="hidden">🔙 Inapoi</button>
+
+  <footer id="dateDisplay"></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

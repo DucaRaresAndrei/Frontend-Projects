@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dynamic Table - Filter & Sort</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <button id="genBtn" class="btn btn-small left hidden">Generate New Data</button>
+    <div class="search-wrap">
+      <div class="input-with-button">
+        <input id="searchInput" class="search" type="text" placeholder="Search" />
+        <button id="searchBtn" class="search-icon" title="Search">🔍</button>
+      </div>
+      <button id="clearBtn" class="btn btn-ghost" title="Reset">Clear</button>
+    </div>
+  </div>
+
+  <main class="container">
+    <button id="genBtnCenter" class="btn generate">Generate Data</button>
+
+    <div class="table-wrap" id="tableWrap" hidden>
+      <table>
+        <thead>
+          <tr>
+            <th data-key="id">ID <span class="arrow"></span></th>
+            <th data-key="name">Name <span class="arrow"></span></th>
+            <th data-key="age">Age <span class="arrow"></span></th>
+            <th data-key="country">Country <span class="arrow"></span></th>
+          </tr>
+        </thead>
+        <tbody id="tbody">
+          <tr><td class="empty" colspan="4">No data yet.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="footer">
+    © Copyright by Rares
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
